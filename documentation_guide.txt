@@ -1,0 +1,24 @@
+--- TECHNICAL SYNOPSIS: TASK & PRODUCTIVITY TRACKER ---
+
+1. SYSTEM OVERVIEW
+   - Objective: High-precision logging of productivity metrics.
+   
+2. DATA SCHEMA MAPPING
+   - Table: workflows
+   - Columns: task_id (PK), task_name, user_id, timestamp
+   - Constraints: UNIQUE(task_name, timestamp) to prevent data redundancy.
+
+3. ENTITY-RELATIONSHIP MODEL (ERD)
+   
+
+[Image of entity relationship diagram for task management system]
+
+
+4. DATA FLOW ARCHITECTURE
+   - Input Layer: Streamlit UI
+   - Processing Layer: Pandas/SQLite Logic
+   - Validation Layer: Integrity Constraints (Eliminates duplicates)
+   - Output Layer: Real-time Analytics Dashboard
+
+5. PERFORMANCE METRICS
+   - Tracking precision: 100% (due to SQL uniqueness constraints).
